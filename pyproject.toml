@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "macscrub"
+version = "1.0.0"
+description = "A modular CLI tool for safely cleaning up macOS system files"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Narthana J"}]
+keywords = ["macos", "cleanup", "system", "cache", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS :: MacOS X",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/narthanaj/macscrub"
+Repository = "https://github.com/narthanaj/macscrub.git"
+
+[project.scripts]
+macscrub = "macscrub.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["macscrub*"]
